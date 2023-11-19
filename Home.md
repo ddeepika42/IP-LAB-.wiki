@@ -49,4 +49,21 @@ the message with its private key. A similar communication pattern from Client-2
 to Client-1 needs to be maintained.
 RSA two way communication between 2 clients
 Server.py
+![image](https://github.com/ddeepika42/IP-LAB-/assets/59677495/49ca3eb5-b0d4-43cb-9f18-255b2237c2d7)
+Client.py
+![image](https://github.com/ddeepika42/IP-LAB-/assets/59677495/078d4241-5be4-46e1-b093-bff5e92a65c5)
+## OUTPUT
+server.py
+![image](https://github.com/ddeepika42/IP-LAB-/assets/59677495/7d07bf45-5b15-452b-9d5b-b2da3a1add5b)
+Client terminal
+![image](https://github.com/ddeepika42/IP-LAB-/assets/59677495/14783649-d5f1-46fd-901e-9233ec80c263)
+![image](https://github.com/ddeepika42/IP-LAB-/assets/59677495/346ad7fa-d01c-40f6-901e-04d310958cc4)
+## Wireshark analysis
+![image](https://github.com/ddeepika42/IP-LAB-/assets/59677495/4972cc55-d11c-4e22-b31b-b28058abc7ac)
+This is the First Message Sent from Client1 (Port Number: 47660) to Client2 via 
+Server (Port Number: 12345)
+![image](https://github.com/ddeepika42/IP-LAB-/assets/59677495/c2d94e38-167e-43d8-ad1f-f215f1a2d67c)
+![image](https://github.com/ddeepika42/IP-LAB-/assets/59677495/cd67e5e0-bd3e-477e-b095-863fc4e3894d)
+
+
 
